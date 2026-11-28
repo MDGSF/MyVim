@@ -1,0 +1,26 @@
+# WSL 2 resource limits
+[general]
+distributionInstallPath=D:\\WSL
+
+[wsl2]
+# Maximum memory for the WSL 2 VM
+memory=6GB
+
+# Number of virtual processors
+processors=4
+
+# Maximum swap space
+swap=2GB
+
+# Swap VHD location
+swapFile=D:\\WSL\\swap.vhdx
+
+# Maximum capacity of each distribution's ext4.vhdx
+defaultVhdSize=100GB
+
+[experimental]
+# Use a sparse VHD so unused disk space can be reclaimed
+sparseVhd=true
+
+# Gradually return unused memory caches to Windows
+autoMemoryReclaim=gradual
